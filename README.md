@@ -149,3 +149,12 @@ Green CI proves those automated gates passed. It does **not** prove physical-cam
 - [Apple: Saliency models](https://developer.apple.com/videos/play/wwdc2019/222/)
 - [Apple: Native photo metadata](https://developer.apple.com/documentation/avfoundation/avcapturephotosettings/metadata)
 - [GitHub: Runner images and current Xcode labels](https://github.com/actions/runner-images)
+
+## Search keywords (ignore)
+
+`ios`, `iphone`, `swift`, `swiftui`, `avfoundation`, `apple-vision`,
+`on-device-ai`, `scene-classification`, `visual-saliency`, `face-landmarks`, `camera-app`, `manual-camera`,
+`raw-photography`, `proraw`, `bayer-raw`, `dng`, `live-photos`, `native-originals`,
+`exposure-control`, `autofocus`, `white-balance`, `histogram`, `focus-peaking`, `zebras`,
+`horizon-lock`, `zoom-lock`, `video-stabilization`, `core-motion`, `heif`, `prores`,
+`exif`, `photo-metadata`, `local-storage`, `video-recording`, `unsigned-ipa`, `xcode`
